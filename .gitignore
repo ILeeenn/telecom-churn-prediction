@@ -1,0 +1,57 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Trained models and serialized artifacts
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.h5
+*.keras
+
+# Original notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Datasets
+*.csv
+*.xlsx
+*.parquet
+data/
+datasets/
+
+# Private source code
+private/
+original/
+models/
+artifacts/
+
+# Academic documentation
+*.pdf
+*.docx
+*.pptx
+
+# Development configurations
+.devcontainer/
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
