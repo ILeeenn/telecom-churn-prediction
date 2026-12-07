@@ -1,81 +1,143 @@
 # Telecom Customer Churn Prediction
 
-A machine learning project designed to predict customer churn in the telecommunications sector using predictive analytics, ensemble learning, and an interactive Streamlit application.
-
-> **Note:** This public repository contains a masked demonstration version of the project. Detailed preprocessing logic, model configurations, trained model artifacts, and original application implementation are intentionally withheld to protect intellectual property.
+[النسخة العربية](README.ar.md)
 
 ## Project Overview
 
-Customer churn represents a significant financial challenge for telecommunications providers. This project explores how machine learning can identify customers at risk of leaving and support proactive customer retention strategies.
+An academic machine learning project focused on analyzing telecommunications customer data to identify patterns associated with customer churn and predict the likelihood of customer attrition.
 
-## Methodology
+The project explores the application of data analytics and machine learning techniques to support customer retention strategies and data-driven business decision-making within the telecommunications industry.
 
-The project follows the CRISP-DM framework:
+## Project Objectives
 
-- Business Understanding
-- Data Understanding
-- Data Preparation
-- Modeling
-- Evaluation
-- Deployment
+- Process and prepare customer data for analysis.
+- Perform exploratory data analysis (EDA).
+- Identify patterns associated with customer churn.
+- Address class imbalance in predictive modeling.
+- Develop and evaluate machine learning classification models.
+- Compare model performance using multiple evaluation metrics.
+- Support data-driven customer retention strategies.
 
-## Dataset
+## Dataset Description
 
-The project uses a publicly available telecommunications dataset sourced from Kaggle.
+The project utilized a publicly available telecommunications customer churn dataset sourced from Kaggle.
 
-| Metric | Value |
-|---|---:|
-| Customer Records | 3,333 |
-| Total Variables | 11 |
-| Input Features | 10 |
-| Non-Churn Customers | 2,850 |
-| Churn Customers | 483 |
-| Churn Rate | 14.49% |
+The dataset includes:
+
+- 3,333 customer records.
+- 10 predictor variables.
+- A binary customer churn target.
+- 483 churned customers, representing approximately 14.49% of the dataset.
+
+The original dataset is not redistributed within this repository.
+
+## Technologies and Tools
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- XGBoost
+- Matplotlib
+- Seaborn
+- Plotly
+- Streamlit
+- Joblib
+
+## Project Methodology
+
+1. Data collection and understanding.
+2. Data cleaning and preprocessing.
+3. Exploratory data analysis.
+4. Feature preparation.
+5. Class imbalance management.
+6. Machine learning model development.
+7. Model evaluation and performance comparison.
+8. Interpretation of analytical results.
+9. Development of an interactive application interface.
 
 ## Machine Learning Models
+
+Four classification models were developed and evaluated:
 
 - Support Vector Machine (SVM)
 - Random Forest
 - XGBoost
-- Stacking Classifier
-
-The models were evaluated using classification metrics, class-weight balancing, and hyperparameter optimization through GridSearchCV.
+- Stacking Ensemble
 
 ## Model Performance
 
-Reported test results after hyperparameter tuning:
+The following results summarize the performance of the models evaluated during the original academic project.
 
 | Model | Accuracy | Precision | Recall | F1-Score |
 |---|---:|---:|---:|---:|
-| Stacking Classifier | 92% | 0.87 | 0.58 | 0.70 |
-| Random Forest | 91% | 0.71 | 0.65 | 0.68 |
-| XGBoost | 91% | 0.93 | 0.42 | 0.58 |
-| SVM | 82% | 0.44 | 0.78 | 0.56 |
+| Stacking Ensemble | 0.92 | 0.87 | 0.58 | 0.70 |
+| Random Forest | 0.91 | 0.71 | 0.65 | 0.68 |
+| XGBoost | 0.91 | 0.93 | 0.42 | 0.58 |
+| SVM | 0.82 | 0.44 | 0.78 | 0.56 |
 
-The tuned Stacking Classifier achieved the highest reported F1-score among the tuned models.
+The Stacking Ensemble achieved the highest overall accuracy and F1-score among the evaluated models.
 
-## Application Features
+XGBoost demonstrated the highest precision, while SVM achieved the highest recall, highlighting the importance of evaluating predictive models beyond accuracy alone.
 
-- Interactive customer churn dashboard
-- Customer behavior analysis
-- Customer attribute input interface
-- Machine learning-based churn classification
-- Business-oriented customer retention insights
+## Business Relevance
 
-## Responsible AI
+Customer churn prediction can support telecommunications companies in understanding customer behavior and improving customer retention strategies.
 
-The project considered responsible AI principles inspired by the SDAIA AI Ethics Framework, including fairness, privacy, transparency, and accountability.
+Potential business applications include:
 
-## Built With
+- Identifying customers at risk of leaving.
+- Supporting targeted retention initiatives.
+- Improving customer relationship management.
+- Supporting customer segmentation.
+- Informing data-driven business decisions.
 
-`Python` · `Pandas` · `NumPy` · `Scikit-learn` · `XGBoost` · `Streamlit` · `Plotly` · `Matplotlib` · `Seaborn` · `Joblib`
+These applications represent potential use cases rather than measured business outcomes.
 
-## Public Version Limitations
+## Technical Skills Demonstrated
 
-This repository is intended for portfolio and demonstration purposes. The public version does not include the original training pipeline, trained models, or operational prediction engine.
+- Data Analytics
+- Data Preprocessing
+- Exploratory Data Analysis (EDA)
+- Feature Engineering
+- Imbalanced Data Handling
+- Machine Learning
+- Ensemble Learning
+- Predictive Analytics
+- Model Evaluation
+- Data Visualization
+- Interactive Application Development
+- Analytical Thinking and Problem-Solving
+- Academic Research
 
-## Intellectual Property
 
-This project was developed as part of an academic machine learning project. Original contributions remain subject to their respective ownership rights.
 
-All rights reserved by the respective rights holders.
+## Publication Scope
+
+This repository is presented as a professional portfolio demonstration of the technical and analytical skills developed throughout the original academic project.
+
+The publicly available materials represent selected and simplified components of the project and do not constitute its complete original implementation.
+
+The original training code, detailed feature engineering procedures, model optimization configurations, trained model artifacts, and proprietary implementation details are intentionally excluded.
+
+The published application demonstration does not perform live predictions.
+
+The repository is not intended to reproduce the complete original research workflow or its reported results.
+
+## Contributions and Intellectual Property
+
+The original project was developed as part of an academic team-based assignment.
+
+This repository does not claim exclusive individual ownership of the complete project or disregard the contributions of other team members.
+
+External datasets, libraries, and third-party resources remain subject to their respective ownership rights and licensing terms.
+
+## Usage Rights
+
+All rights are reserved by their respective owners.
+
+This repository is intended for professional portfolio and project demonstration purposes.
+
+It is not an open-source project.
+
+For further information, please refer to the [LICENSE](LICENSE) file.
